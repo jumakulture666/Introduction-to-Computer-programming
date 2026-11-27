@@ -1,0 +1,15 @@
+# Compiled programs
+*.o
+*.out
+*.exe
+
+# Week 2 compiled executable
+week2_practicals/week_two
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*~
